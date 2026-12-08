@@ -1,0 +1,7 @@
+baseURL = "https://gedd.es/"
+locale = "en-gb"
+title = "The Geddes Family"
+disableKinds = ["taxonomy", "term", "RSS"]
+
+[params]
+  description = "Hannah, James, Matilda and Sebastian Geddes."

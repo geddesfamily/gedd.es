@@ -1,0 +1,15 @@
+{{ define "main" }}
+<section class="intro">
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+</section>
+<section class="people">
+  {{ range (where site.RegularPages "Section" "people").ByWeight }}
+  <article class="card">
+    <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+    {{ .Content }}
+    {{ partial "person-links.html" . }}
+  </article>
+  {{ end }}
+</section>
+{{ end }}

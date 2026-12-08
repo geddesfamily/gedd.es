@@ -1,0 +1,8 @@
+{{ define "main" }}
+<article class="card single">
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+  {{ partial "person-links.html" . }}
+</article>
+<p><a href="{{ "/" | relURL }}">&larr; Back to the family</a></p>
+{{ end }}
